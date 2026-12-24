@@ -1,0 +1,14 @@
+id,description,reporter,module
+1,Application crashes immediately on startup with a NullPointerException,Ali,Login
+2,Data loss occurs after saving changes records are permanently deleted,Sara,Database
+3,Security vulnerability unauthorized users can access other accounts data,Hamza,Authentication
+4,Production server goes down completely under normal load,Usman,API
+5,Search results do not update correctly when filters are applied,Ayesha,Search
+6,File upload fails for files larger than 10MB and shows no error message,Bilal,Upload
+7,Login works but user session expires randomly after 2 minutes,Fatima,Session
+8,Button alignment is slightly off on the settings page,Noman,UI
+9,Typo found in the error message text on checkout page,Zara,Checkout
+10,Tooltip shows outdated version number in the footer,Hassan,UI
+11,App crashes right after startup with a NullPointerException,Omar,Login
+12,bug,Imran,UI
+13,"Steps to reproduce: 1. Login 2. Upload a file larger than 10MB. Expected result: file uploads successfully. Actual result: upload fails silently with no error shown. Environment: Chrome browser, Windows 11.",Bilal,Upload
